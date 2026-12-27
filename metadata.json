@@ -1,0 +1,6 @@
+{
+  "name": "animedetail",
+  "description": "A dark-mode editorial guide to famous anime and television shows featuring short storylines, ratings, instant search, and a personal watchlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
